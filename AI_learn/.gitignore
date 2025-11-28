@@ -1,0 +1,20 @@
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+
+# 忽略 虚拟环境 (非常重要，否则几千个文件传上去)
+venv/
+.venv/
+env/
+
+# 忽略 IDE 配置
+.idea/
+
+# 忽略 我们下载的大模型和生成的数据库
+my_model_cn/
+my_vector_db/
+real_chroma_db/
+chroma_db/
+
+# 忽略 你的真实密钥 (如果有单独文件)
+.env

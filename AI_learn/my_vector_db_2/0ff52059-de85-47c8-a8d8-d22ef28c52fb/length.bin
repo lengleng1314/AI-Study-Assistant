@@ -1,0 +1,1 @@
+invalid type: string "已知球的半径为 $3$，则该球的表面积为 $\\displaystyle \\underline{\\qquad\\qquad}$。\n\n### 答案\n$36\\pi$\n\n### 解析\n根据球的表面积公式 $\\displaystyle S = 4\\pi r^2$，将半径 $\\displaystyle r = 3$ 代入可得：\n$$\nS = 4\\pi \\times 3^2 = 4\\pi \\times 9 = 36\\pi\n$$\n故该球的表面积为 $\\displaystyle 36\\pi$。", expected f64e  
